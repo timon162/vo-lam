@@ -1,0 +1,160 @@
+.homeHeader .appinfo__item--privacy {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--register {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--topup {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--downappstore {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--downggplay {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--downapk {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+.homeHeader .appinfo__item--downpc {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-common.png);
+}
+
+/* floating */
+
+.floating .floatright__item--downappstore {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--downggplay {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--downapk {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--downpc {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--fanpage {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--groupfb {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--tiktok {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--youtube {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--entercode {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--top {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__main.active .floatright__item--toggle {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.floating .floatright__item--toggle {
+    background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t11/_sprites-float.png);
+}
+
+.homeHeader .logo,
+.homeHeader .toplink {
+    display: none;
+}
+
+.homeHeader .mb-appinfo {
+    top: 1050px;
+}
+
+.homeChar .char_item__info .char_item__paragraph {
+    font-size: 16px;
+}
+
+.article__content h4 {
+    margin: 50px 0;
+}
+
+.homeHeader .f1-taipc,
+.homeHeader .f1-taiapk {
+    display: none;
+    background-size: contain;
+    width: 245px;
+    height: 70px;
+}
+
+.homeAction .section__content:after {
+    background: url(//img.zing.vn/upload/vltkmax/source/News/2022/t10/f6-bgchar.png)
+        0 0 no-repeat;
+}
+
+.commonFooter .footer {
+    margin: 10px auto 0;
+}
+
+.commonFooter .footer__icon {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+@media (orientation: portrait) {
+    .homeAction .section__content:after,
+    .subNews .news_item__thumbnail,
+    .subSubweb .news_item__thumbnail {
+        display: none;
+    }
+
+    .subNews .news_item__title,
+    .subSubweb .news_item__title {
+        width: 100%;
+    }
+
+    .subNews .news_tab .tab li:not(:last-child),
+    .subSubweb .news_tab .tab li:not(:last-child) {
+        width: 24%;
+        text-align: center;
+    }
+
+    .homeAction .feature_item__thumbnail img {
+        -o-object-fit: unset;
+        object-fit: unset;
+        width: 100%;
+        height: auto;
+    }
+
+    .homeHeader .f1-taipc {
+        display: block;
+        position: absolute;
+        left: 260px;
+        top: 0px;
+        background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t9/pc.png);
+    }
+
+    .homeHeader .f1-taiapk {
+        display: block;
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        background-image: url(//img.zing.vn/upload/vltkmax/source/News/2022/t9/apk_h.png);
+    }
+}

@@ -150,7 +150,6 @@ $("#classSelect").on("change", function (e) {
     $postData = {
         id_mon_phai: $(this).val(),
     };
-    console.log($postData);
     $.ajax({
         url: $urlP_MP,
         method: "POST",

@@ -19,6 +19,14 @@ class AppServiceProvider extends ServiceProvider
             \App\Repositories\Interfaces\HomeRankInterfaceRepository::class,
             \App\Repositories\HomeRankRepository::class
         );
+        $this->app->bind(
+            \App\Services\Interfaces\AuthInterfaceService::class,
+            \App\Services\AuthService::class
+        );
+        $this->app->bind(
+            \App\Repositories\Interfaces\AuthInterfaceRepository::class,
+            \App\Repositories\AuthRepository::class
+        );
     }
 
     /**

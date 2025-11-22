@@ -31,9 +31,8 @@ class HomeRankService implements HomeRankInterfaceService
         return $this->HomeRankRepository->getMonPhai();
     }
 
-    public function postMonPhai($request): array
+    public function postMonPhai($id_mon_phai): array
     {
-        $id_mon_phai = $request->input('id_mon_phai');
         return $this->HomeRankRepository->postMonPhai($id_mon_phai);
     }
 

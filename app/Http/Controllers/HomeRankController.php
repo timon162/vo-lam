@@ -45,8 +45,8 @@ class HomeRankController extends Controller
 
     public function postMonPhai(Request $request)
     {
-
-        $homeRankService = $this->homeRankService->postMonPhai($request);
+        $id_mon_phai = $request->input('id_mon_phai');
+        $homeRankService = $this->homeRankService->postMonPhai($id_mon_phai);
 
         return response()->json($homeRankService);
     }
